@@ -1,7 +1,4 @@
-# Git Convention
-
 **팀원 모두는 Fork를 통해 작업합니다.**
-
 ---
 ### Issue
 
