@@ -251,6 +251,16 @@
 5. Conflict 해결 도중 예상치 못한 상황이 발생한 경우, 그 즉시 팀원들에게 알린다.
 
 ---
+### 디렉토리 구조
+디렉토리 구조는 Models, Resources, Extensions, Views, ViewControllers로 관리한다.
+자신이 작업하는 영역(View 단위 등)에 대해 하위 디렉토리에 새로운 디렉토리를 생성해 관련 파일들을 업로드한다.
+
+ex) 
+MainViewController에 대한 작업을 한다면
+1. ViewController 디렉토리 하위에 MainViewController 디렉토리 생성
+2. MainViewController 디렉토리 내에 MainViewController.swift, MainViewController+SthExtension.swift 등의 작업과 관련된 파일을 생성
+
+---
 
 ### Kanban
 
