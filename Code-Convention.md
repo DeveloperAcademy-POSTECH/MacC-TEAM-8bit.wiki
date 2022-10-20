@@ -3,7 +3,7 @@
 - 더이상 상속하지 않는 뷰 관련 클래스는 `private`으로 선언한다.
     - 컴파일의 효율을 위해
 ```swift
-private class ExampleView: UIViewController {
+final class ExampleView: UIViewController {
     // code
 }
 ```
