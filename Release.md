@@ -2,6 +2,7 @@
 
 |Release Version|Release Date|Final Commit|Version Record|Description|
 |:---:|:---|:---|:---|:---|
+|`1.0.3`|2022.11.20(예정)|`작업중`|FIX: 사용성 개선을 위한 UI 및 로직 수정|1.사용자 피드백 기반 UI 및 로직 수정 <br> [Sprint.2 Project](https://github.com/orgs/DeveloperAcademy-POSTECH/projects/31) 참고|
 |`1.0.2`|2022.11.12|[520fddbae6fd96050bf224de20ce6c2c78cc9681](https://github.com/DeveloperAcademy-POSTECH/MacC-TEAM-8bit/commit/520fddbae6fd96050bf224de20ce6c2c78cc9681) |FIX:앱 최적화|1.앱 용량을 차지하던 데이터 제거 <br> 2. SwipeableViewController의 SwipeableCard Swipe 시 상단 아이템을 가리던 문제 수정|
 |`1.0.1`|2022.11.11|[60085b592c45d05ba37192b5f0a8549917bcbb51](https://github.com/DeveloperAcademy-POSTECH/MacC-TEAM-8bit/commit/60085b592c45d05ba37192b5f0a8549917bcbb51)|BUG FIX: UI 수정 및 로직 개선|1. `1.0.0`에서 발견된 버그 수정|
 |`1.0.0`|2022.11.09|[cb52738965ae351c5713c7afb511a4b32a8ddeb6](https://github.com/DeveloperAcademy-POSTECH/MacC-TEAM-8bit/commit/cb52738965ae351c5713c7afb511a4b32a8ddeb6)|Initial Release|Initial Release|
