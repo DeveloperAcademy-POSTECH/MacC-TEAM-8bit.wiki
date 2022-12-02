@@ -2,6 +2,7 @@
 
 |Release Version|Release Date|Final Commit|Version Record|Description|
 |:---:|:---|:---|:---|:---|
+|`1.1.0`|2022.12.02(예정)|---|ADD: 루트파인딩 기능 추가 <br> FIX: 사용성 개선을 위한 UI 및 로직 수정|1. 루트 파인딩 시퀀스에 따라 손, 발 스탬프 찍기 기능 추가 <br> 2. 루트파인딩 기록의 수정, 보관 기능 추가|
 |`1.1.0`|2022.11.24|[f3f62edefc8db8eaa23cad71c252d96a83053232](https://github.com/DeveloperAcademy-POSTECH/MacC-TEAM-8bit/commit/f3f62edefc8db8eaa23cad71c252d96a83053232)|ADD: 나의 활동 페이지 추가 ADD: 영상 Export 기능 추가 <br> FIX: 영상 업로드 시 영상 제거 옵션 추가|1. 클라이밍 문제풀이 내역 및 방문 기록 등이 확인 가능한 나의 활동 페이지 추가 <br> 2.사진 앱으로 영상 Export 기능 추가 <br> 3.영상 업로드 과정의 영상 제거 옵션 추가|
 |`1.0.3`|2022.11.20|[52b5113f9c1f54bf1a8b43a25cb5477e4a5fef98](https://github.com/DeveloperAcademy-POSTECH/MacC-TEAM-8bit/commit/52b5113f9c1f54bf1a8b43a25cb5477e4a5fef98)|FIX: 사용성 개선을 위한 UI 및 로직 수정|1.사용자 피드백 기반 UI 및 로직 수정 <br> [Sprint.2 Project](https://github.com/orgs/DeveloperAcademy-POSTECH/projects/31) 참고|
 |`1.0.2`|2022.11.12|[520fddbae6fd96050bf224de20ce6c2c78cc9681](https://github.com/DeveloperAcademy-POSTECH/MacC-TEAM-8bit/commit/520fddbae6fd96050bf224de20ce6c2c78cc9681) |FIX: 앱 최적화|1.앱 용량을 차지하던 데이터 제거 <br> 2. SwipeableViewController의 SwipeableCard Swipe 시 상단 아이템을 가리던 문제 수정|
